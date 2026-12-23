@@ -1,16 +1,16 @@
 # amichne/homebrew-tap
 
-Homebrew casks for tools published by [amichne](https://github.com/amichne), on macOS and Linux.
+Homebrew packages for tools published by [amichne](https://github.com/amichne).
 
-```bash
-brew install amichne/tap/git-attributed
-```
+| Install | Platforms | Source |
+| --- | --- | --- |
+| `brew install amichne/tap/git-attributed` | macOS and Linux | [amichne/attributed](https://github.com/amichne/attributed) |
+| `brew install amichne/tap/kast`, then `kast install` | macOS on Apple silicon | [amichne/kast](https://github.com/amichne/kast) |
 
-| Cask | Source |
-| --- | --- |
-| `git-attributed` | [amichne/attributed](https://github.com/amichne/attributed) |
+Each project generates its own file. Change the project, not the files in this tap:
 
-Each project's release workflow generates its cask with GoReleaser. Change the project's `.goreleaser.yaml`, not the files in this tap.
+- `Casks/git-attributed.rb`: GoReleaser writes it from the project's `.goreleaser.yaml`.
+- `Formula/kast.rb`: the [bootstrap release](https://github.com/amichne/kast/blob/main/docs/development.md#bootstrap-release) of Kast renders it.
 
 ## Mirrors
 
