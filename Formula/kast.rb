@@ -3,7 +3,7 @@ class Kast < Formula
   desc "Compiler-grounded Kotlin and Java code queries for coding agents"
   homepage "https://kast.michne.com"
   url "https://github.com/amichne/kast/releases/download/bootstrap-4ee75fbfb454/kast-bootstrap-macos-aarch64"
-  version "1.0.0-rc.2"
+  version "1.0.0"
   sha256 "d23205c39f63204129fd0b27302a21a2395a3fe7ff8d168d3d3dc3c91b7ccc46"
   license "GPL-3.0-only"
 
