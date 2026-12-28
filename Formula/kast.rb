@@ -2,16 +2,16 @@
 class Kast < Formula
   desc "Compiler-grounded Kotlin and Java code queries for coding agents"
   homepage "https://kast.michne.com"
-  url "https://github.com/amichne/kast/releases/download/bootstrap-4ee75fbfb454/kast-bootstrap-macos-aarch64"
-  version "1.0.0"
-  sha256 "d23205c39f63204129fd0b27302a21a2395a3fe7ff8d168d3d3dc3c91b7ccc46"
+  url "https://github.com/amichne/kast/releases/download/bootstrap-6bc16a2ddf73/kast-bootstrap-macos-aarch64"
+  version "1.0.2"
+  sha256 "7b46df8e9b9502d249f899b0ba5c9b95f9ff702561541bf0fa97b02f5b7f0347"
   license "GPL-3.0-only"
 
   depends_on arch: :arm64
   depends_on :macos
 
   resource "notices" do
-    url "https://github.com/amichne/kast/releases/download/bootstrap-4ee75fbfb454/kast-bootstrap-THIRD_PARTY_NOTICES.txt"
+    url "https://github.com/amichne/kast/releases/download/bootstrap-6bc16a2ddf73/kast-bootstrap-THIRD_PARTY_NOTICES.txt"
     sha256 "d95bd25c70f742bcb3014f3fea47c40d5f5d9cee7b067e4b3b781093bc900150"
   end
 
